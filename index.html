@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVO Brand Experience</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="navbar">
+        <div class="logo">EVO</div>
+        <div class="nav-links">
+            <a href="#sobre">Sobre</a>
+            <a href="#entregas">O que entregamos</a>
+            <a href="#cases">Cases</a>
+            <a href="#contato">Contato</a>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-bg">
+            <img src="assets/hero_bg.png" alt="EVO Hero Background">
+            <div class="overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h2 class="hero-subtitle">Cada detalhe importa</h2>
+            <h1 class="hero-title">Somos a EVO</h1>
+            <p class="hero-text">Nossos projetos não são apenas encontros, mas também catalisadores de cultura, presença e transformação.</p>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="line"></div>
+        </div>
+    </header>
+
+    <section class="section about" id="sobre">
+        <div class="container flex-row">
+            <div class="about-text">
+                <h2 class="section-title">Pouca idade, <br>Mas com bagagem <br><em>de sobra.</em></h2>
+                <p>Por trás da EVO está uma equipe que carrega mais de 15 anos de estrada em produção de eventos corporativos - do briefing inicial à entrega.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-number">+15</span>
+                        <span class="stat-label">Anos de experiência<br>de mercado</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">+6</span>
+                        <span class="stat-label">Grandes marcas<br>atendidas</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">+30</span>
+                        <span class="stat-label">Eventos<br>produzidos</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="assets/event_crowd.png" alt="Corporate event crowd">
+            </div>
+        </div>
+    </section>
+
+    <section class="section services" id="entregas">
+        <div class="container">
+            <div class="services-header">
+                <h2 class="section-title">O que entregamos</h2>
+                <p>Arquitetura de experiências com estratégia e alma.</p>
+            </div>
+            
+            <div class="bento-grid">
+                <div class="bento-item big">
+                    <h3>Conceito e Criação</h3>
+                    <p>Desenvolvimento de ideias que conectam pessoas e marcas.</p>
+                </div>
+                <div class="bento-item">
+                    <h3>Com. Visual</h3>
+                    <p>Identidade e presença de marca em cada detalhe.</p>
+                </div>
+                <div class="bento-item">
+                    <h3>Gestão de fornecedores</h3>
+                    <p>Curadoria e coordenação das melhores parcerias.</p>
+                </div>
+                <div class="bento-item">
+                    <h3>Produção Executiva</h3>
+                    <p>Execução impecável do início ao fim.</p>
+                </div>
+                <div class="bento-item">
+                    <h3>Logística e Operação</h3>
+                    <p>Controle absoluto de todos os movimentos.</p>
+                </div>
+                <div class="bento-item big">
+                    <h3>Planejamento Estratégico</h3>
+                    <p>Visão de longo prazo para experiências memoráveis.</p>
+                </div>
+            </div>
+
+            <div class="services-list-container">
+                <ul class="services-list">
+                    <li>Convenções</li>
+                    <li>Eventos de integração e Endomarketing</li>
+                    <li>Eventos de relacionamento</li>
+                    <li>Feiras e Stands</li>
+                    <li>Lançamentos de Produto</li>
+                    <li>Treinamentos e Workshops</li>
+                    <li>Eventos de Final de Ano</li>
+                    <li>Eventos Híbridos e Digitais</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cases" id="cases">
+        <div class="container">
+            <h2 class="section-title center">Quem viveu, conta.</h2>
+            <p class="center section-subtitle">Uma seleção de projetos que mostram como a EVO pensa, planeja e executa.</p>
+
+            <div class="case-studies">
+                <div class="case-card">
+                    <div class="case-img">
+                        <img src="assets/event_crowd.png" alt="Summit Educação Sicredi">
+                    </div>
+                    <div class="case-info">
+                        <span class="case-tag">Convenção Corporativa</span>
+                        <h3>Summit Educação Sicredi</h3>
+                        <p class="case-meta">2023 | 800 Participantes | 01 Dia</p>
+                        <p>Da concepção ao encerramento, a EVO assumiu a produção completa... Um evento pensado em cada detalhe para engajar, inspirar e entregar resultado.</p>
+                    </div>
+                </div>
+
+                <div class="case-card reverse">
+                    <div class="case-img">
+                        <img src="assets/stand_design.png" alt="Stand Tecfil/Vox">
+                    </div>
+                    <div class="case-info">
+                        <span class="case-tag">Stand / Feira</span>
+                        <h3>Stand Tecfil/Vox - Autopar</h3>
+                        <p class="case-meta">2018 | 8000 Visitantes | 04 Dias</p>
+                        <p>A EVO foi responsável pelo projeto completo do stand da Tecfil - do desenvolvimento do conceito visual à execução em obra. Presença de marca que comunica antes mesmo de qualquer palavra.</p>
+                    </div>
+                </div>
+                
+                <div class="case-card">
+                    <div class="case-img">
+                        <img src="assets/stand_design.png" alt="Feira Sabores do Paraná">
+                    </div>
+                    <div class="case-info">
+                        <span class="case-tag">Feira Governamental</span>
+                        <h3>Feira Sabores do Paraná</h3>
+                        <p class="case-meta">2025 | 15000 Visitantes | 120 Stands</p>
+                        <p>Operação de escala pública com precisão e excelência de mercado privado. Coordenamos fornecedores, gerenciamos a operação e garantimos cada etapa do evento.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contact" id="contato">
+        <div class="container text-center">
+            <h2 class="section-title">O que podemos fazer pela sua marca hoje?</h2>
+            <p class="contact-cta">Vamos transformar o seu próximo evento.</p>
+            
+            <div class="contact-info">
+                <a href="mailto:mikael@evobrandxp.com.br" class="contact-link">mikael@evobrandxp.com.br</a>
+                <a href="tel:+5541988728701" class="contact-link">(41) 98872-8701</a>
+                <a href="https://www.evobrandxp.com.br" target="_blank" class="contact-link">www.evobrandxp.com.br</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 EVO Brand Experience. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
